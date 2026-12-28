@@ -30,7 +30,3 @@ Python 3 with numpy, pandas, scipy, xarray, netcdf4, rioxarray and gdal.
 ## Mapping
 
 The mapping cell produces one set of layers at a time. Choose the HTF frequency (`mhhw`, `1days`, `20days`, `50days`), VLM case (`modeled`, `linear`, `offset`, `no`) and scenarios (`low`, `int_low`, `int`, `int_high`, `high`) at the top of that cell. One scenario takes about 15 minutes.
-
-## License
-
-MIT
